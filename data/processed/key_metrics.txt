@@ -1,0 +1,6 @@
+Total Revenue: £3,227,076.35
+Total Orders: 53,471
+Unique Customers: 3,500
+Average Order Value: £60.35
+Champions % of Base: 25.1%
+Champions % of Revenue: 36.5%
